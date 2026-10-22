@@ -4,9 +4,9 @@
 .DS_Store
 wrangler.toml
 
-# Under-construction gate: the real site below is built but not
-# linked up yet (about/privacy/terms/category/case-study pages still
-# pending). Remove these lines when ready to launch for real.
+# Under-construction gate: the real site below is fully built but
+# not public yet. To launch: remove these lines, then rename
+# home.html to index.html (the current index.html is the gate page).
 home.html
 contact.html
 about.html
@@ -18,7 +18,17 @@ illustration3d.html
 event-design
 brandingmerch
 illustration3d
-styles.css
-main.js
+site.css
+site.js
+page.js
 images
 fonts
+
+# Permanent excludes, keep even after the gate above is removed:
+# working files that should never be publicly served.
+mockups
+image-audit
+images/archive
+Eversole.Design Branding
+BRANDING.md
+SITEMAP.md
