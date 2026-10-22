@@ -316,6 +316,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible{ outline: 2px 
 .tool-row{ display: grid; grid-template-columns: 2.2rem 1fr; gap: .1rem .6rem; }
 .tool-row .ghost{ grid-row: span 2; font: 400 .72rem/1.6 'Plex Mono', monospace; color: var(--dim); }
 .tool-row .name{ font: 700 1.1rem/1.2 'Bricolage Grotesque', sans-serif; }
+/* One-color app logos, masked so they take the ink color in both themes */
+.tool-logo{
+  display: inline-block; width: 1.05em; height: 1.05em; margin-right: .45em; vertical-align: -.16em;
+  background: currentColor; -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat;
+}
 .tool-row .func{ font-size: .9rem; color: var(--dim); }
 .cred-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: .3rem 2.5rem; }
 .cred-card{ display: grid; grid-template-columns: 2.2rem 1fr; gap: .6rem; padding: .7rem 0; text-decoration: none; }
