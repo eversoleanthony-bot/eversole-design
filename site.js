@@ -1,3 +1,21 @@
+/* Hero name: accent spotlight follows the cursor, fine pointers only */
+(function () {
+  var name = document.querySelector('.hero h1');
+  if (!name || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+
+  var raf = 0, mx = 0, my = 0;
+  function place() {
+    raf = 0;
+    name.style.setProperty('--mx', mx + 'px');
+    name.style.setProperty('--my', my + 'px');
+  }
+  name.addEventListener('mousemove', function (e) {
+    var r = name.getBoundingClientRect();
+    mx = e.clientX - r.left; my = e.clientY - r.top;
+    if (!raf) raf = requestAnimationFrame(place);
+  });
+})();
+
 /* Index filter, list/grid toggle, cursor-follow preview. No scroll listeners. */
 (function () {
   var index = document.getElementById('index');
