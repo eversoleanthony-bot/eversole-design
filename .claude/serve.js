@@ -35,4 +35,4 @@ http.createServer((req, res) => {
     'Cache-Control': 'no-store',
   });
   fs.createReadStream(file).pipe(res);
-}).listen(port, '127.0.0.1', () => console.log(`Preview at http://localhost:${port}/home.html`));
+}).listen(port, '127.0.0.1', () => console.log(`Preview at http://localhost:${port}/`));
