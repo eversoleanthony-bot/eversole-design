@@ -11,7 +11,7 @@
 .quote cite{ color:rgba(243,234,215,.8); }
 .quote blockquote{ font-size:clamp(1.7rem,3.4vw,2.8rem); }
 
-.blocks{ display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); min-height:clamp(15rem,26vw,22rem); background:var(--accent); color:var(--ground); }
+.blocks{ display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); min-height:clamp(13rem,21vw,19rem); background:var(--accent); color:var(--ground); }
 .plate{ padding:clamp(1.4rem,3.4vw,3rem) var(--pad); display:flex; flex-direction:column; justify-content:space-between; gap:1.2rem; }
 .name{ margin:0; font:400 clamp(2.8rem,7.6vw,7.4rem)/.88 var(--display); letter-spacing:-.02em; }
 .name em{ font-style:italic; color:#f6b79c; }
