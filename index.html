@@ -3,205 +3,202 @@
 <head>
 <meta charset="utf-8">
 <title>Eversole Design Co.</title>
-<meta name="description" content="Anthony Eversole is a Salt Lake City based designer working across event design, branding and merch, and illustration and 3D.">
+<meta name="description" content="Anthony Eversole is a Salt Lake City graphic designer working across web, motion, brand identity, event design and illustration.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d0c0b">
 <link rel="icon" href="/images/brand/mark-ink.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eversole Design Co.">
 <meta property="og:title" content="Eversole Design Co.">
-<meta property="og:description" content="Anthony Eversole is a Salt Lake City based designer working across event design, branding and merch, and illustration and 3D.">
+<meta property="og:description" content="Anthony Eversole is a Salt Lake City graphic designer working across web, motion, brand identity, event design and illustration.">
 <meta property="og:url" content="https://eversole.design/">
 <meta property="og:image" content="https://eversole.design/images/event-ucua-summit.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="dir-c">
 
 <nav class="nav">
-  <a class="brand" href="/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/brand/mark-paper.svg"><img src="images/brand/mark-ink.svg" alt=""></picture><span>Eversole Design Co.</span></a>
+  <a class="brand" href="/"><img src="images/brand/mark-paper.svg" alt=""><span>Eversole Design Co.</span></a>
   <div class="links">
-    <a href="#index">Work</a>
+    <a href="#work">Work</a>
     <a href="about.html">About</a>
     <a class="btn" href="contact.html">Contact</a>
   </div>
 </nav>
 
-<header class="hero">
-  <h1>Anthony<br>Eversole</h1>
-  <p>Designer in Salt Lake City. Event environments, brand identity, illustration and 3D.</p>
-</header>
-
-<main id="index-wrap">
-  <div class="controls">
-    <div class="group" role="group" aria-label="Filter by discipline">
-      <button type="button" data-filter="all" aria-pressed="true">All 38</button>
-      <button type="button" data-filter="event" aria-pressed="false">Event 20</button>
-      <button type="button" data-filter="branding" aria-pressed="false">Brand 13</button>
-      <button type="button" data-filter="illustration" aria-pressed="false">Illustration 5</button>
+<div class="stage" id="work">
+  <aside class="rail">
+    <h1 class="sr">Anthony Eversole</h1>
+    <video id="nameVideo" class="name-video" muted playsinline preload="auto" poster="media/name-animation-poster.webp" aria-hidden="true"><source src="media/name-animation.mp4" type="video/mp4"></video>
+    <p class="lede">Graphic designer for web and motion. Brand identity, event environments, illustration and 3D from Salt Lake City.</p>
+    <div class="filters" role="group" aria-label="Filter by discipline">
+      <button type="button" data-filter="all" aria-pressed="true">All <i>38</i></button>
+      <button type="button" data-filter="event" aria-pressed="false">Event <i>20</i></button>
+      <button type="button" data-filter="branding" aria-pressed="false">Brand <i>13</i></button>
+      <button type="button" data-filter="illustration" aria-pressed="false">Illustration <i>5</i></button>
     </div>
-    <div class="group" role="group" aria-label="View">
-      <button type="button" data-view="list" aria-pressed="true">List</button>
-      <button type="button" data-view="grid" aria-pressed="false">Grid</button>
-    </div>
-  </div>
-
-  <ul class="index" id="index">
-    <li data-cat="event"><a class="item" href="event-design/ucua.html" data-img="images/event-ucua-summit.jpg">
-      <span class="n">01</span><span class="t">UCUA Credit Union Summit 2026</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-ucua-summit.jpg" alt="UCUA Credit Union Summit 2026" loading="lazy" width="1500" height="1125">
+    <p class="rail-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="mailto:eversole.anthony@gmail.com">Email</a></p>
+  </aside>
+  <main>
+    <ul class="tiles" id="tiles">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/rodeo.html" data-clip="media/clips/rodeo.mp4">
+      <span class="media"><img src="media/t/rodeo-800.webp" srcset="media/t/rodeo-480.webp 480w, media/t/rodeo-800.webp 800w, media/t/rodeo-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="That Famous Preston Night Rodeo" width="1500" height="1125" fetchpriority="high" decoding="async"></span>
+      <span class="meta"><span class="t">That Famous Preston Night Rodeo</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/ffkr-50th-anniversary.html" data-img="images/event-ffkr-50th-anniversary.jpg">
-      <span class="n">02</span><span class="t">FFKR Architects 50th Anniversary</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-ffkr-50th-anniversary.jpg" alt="FFKR Architects 50th Anniversary environment" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/ucua.html" data-clip="media/clips/ucua.mp4">
+      <span class="media"><img src="media/t/ucua-800.webp" srcset="media/t/ucua-480.webp 480w, media/t/ucua-800.webp 800w, media/t/ucua-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="UCUA Credit Union Summit 2026" width="1500" height="1125" fetchpriority="high" decoding="async"></span>
+      <span class="meta"><span class="t">UCUA Credit Union Summit 2026</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/rookroll.html" data-img="images/branding-rook-and-roll.jpg">
-      <span class="n">03</span><span class="t">Rook &amp; Roll</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-rook-and-roll.jpg" alt="Rook and Roll tabletop gaming shop" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/rookroll.html" data-clip="media/clips/rookroll.mp4">
+      <span class="media"><img src="media/t/rookroll-800.webp" srcset="media/t/rookroll-480.webp 480w, media/t/rookroll-800.webp 800w, media/t/rookroll-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Rook and Roll tabletop gaming shop" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Rook &amp; Roll</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/becx.html" data-img="images/event-becx.jpg?v=2">
-      <span class="n">04</span><span class="t">Best Ever Conference X</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-becx.jpg?v=2" alt="Best Ever Conference X" loading="lazy" width="1500" height="1125">
+    <li data-cat="illustration"><a class="tile" href="illustration3d/women-composer-series.html" data-clip="media/clips/women-composer-series.mp4">
+      <span class="media"><img src="media/t/women-composer-series-800.webp" srcset="media/t/women-composer-series-480.webp 480w, media/t/women-composer-series-800.webp 800w, media/t/women-composer-series-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Women Composer Series" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Women Composer Series</span><span class="d">Illustration &amp; 3D</span></span>
     </a></li>
-    <li data-cat="illustration"><a class="item" href="illustration3d/theatrical-posters.html" data-img="images/illustration-tartuffe.jpg">
-      <span class="n">05</span><span class="t">Theatrical Posters</span><span class="d">Illustration &amp; 3D</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/illustration-tartuffe.jpg" alt="Tartuffe theatrical poster" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/bgc-growing-opportunities.html" data-clip="media/clips/bgc-growing-opportunities.mp4">
+      <span class="media"><img src="media/t/bgc-growing-opportunities-800.webp" srcset="media/t/bgc-growing-opportunities-480.webp 480w, media/t/bgc-growing-opportunities-800.webp 800w, media/t/bgc-growing-opportunities-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Boys and Girls Club: Growing Opportunities" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Boys &amp; Girls Club: Growing Opportunities</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/fintechxchange2026.html" data-img="images/event-fintechxchange.jpg">
-      <span class="n">06</span><span class="t">Fintech XChange 2026</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-fintechxchange.jpg" alt="Fintech XChange 2026" loading="lazy" width="1500" height="1125">
+    <li data-cat="illustration"><a class="tile" href="illustration3d/3d.html" data-clip="media/clips/3d.mp4">
+      <span class="media"><img src="media/t/3d-800.webp" srcset="media/t/3d-480.webp 480w, media/t/3d-800.webp 800w, media/t/3d-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="3D render work" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">3D Work</span><span class="d">Illustration &amp; 3D</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/lhmholidayparty2025.html" data-img="images/event-lhm-holiday.jpg">
-      <span class="n">07</span><span class="t">Larry H. Miller Company Holiday Party 2025</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-lhm-holiday.jpg" alt="LHM Holiday Party 2025" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/wu150.html" data-clip="media/clips/wu150.mp4">
+      <span class="media"><img src="media/t/wu150-800.webp" srcset="media/t/wu150-480.webp 480w, media/t/wu150-800.webp 800w, media/t/wu150-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Westminster University 150" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Westminster University 150</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/rodeo.html" data-img="images/work/brandingmerch/rodeo/IMG_8751_peek.jpg">
-      <span class="n">08</span><span class="t">That Famous Preston Night Rodeo</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-preston-night-rodeo.jpg?v=2" alt="That Famous Preston Night Rodeo" loading="lazy" width="1500" height="1125">
+    <li data-cat="illustration"><a class="tile" href="illustration3d/theatrical-posters.html" data-clip="media/clips/theatrical-posters.mp4">
+      <span class="media"><img src="media/t/theatrical-posters-800.webp" srcset="media/t/theatrical-posters-480.webp 480w, media/t/theatrical-posters-800.webp 800w, media/t/theatrical-posters-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Tartuffe theatrical poster" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Theatrical Posters</span><span class="d">Illustration &amp; 3D</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/bgc-growing-opportunities.html" data-img="images/event-bgc-growing-opportunities.jpg">
-      <span class="n">09</span><span class="t">Boys &amp; Girls Club: Growing Opportunities</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-bgc-growing-opportunities.jpg" alt="Boys and Girls Club: Growing Opportunities" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/vsl-salt-summit.html" data-clip="media/clips/vsl-salt-summit.mp4">
+      <span class="media"><img src="media/t/vsl-salt-summit-800.webp" srcset="media/t/vsl-salt-summit-480.webp 480w, media/t/vsl-salt-summit-800.webp 800w, media/t/vsl-salt-summit-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Salt Summit" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Salt Summit</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/run-ventures-deer-valley.html" data-img="images/case/case-run-ventures-deer-valley-6.jpg">
-      <span class="n">10</span><span class="t">Run Ventures at St. Regis Deer Valley</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-run-ventures-deer-valley.jpg" alt="Run Ventures at St. Regis Deer Valley" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/nacesaintsandsinners.html" data-clip="media/clips/nacesaintsandsinners.mp4">
+      <span class="media"><img src="media/t/nacesaintsandsinners-800.webp" srcset="media/t/nacesaintsandsinners-480.webp 480w, media/t/nacesaintsandsinners-800.webp 800w, media/t/nacesaintsandsinners-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Seven deadly sins prize wheel for NACE Saints and Sinners" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">NACE Saints and Sinners</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/caliber-tribal-fintech-forum.html" data-img="images/case/case-caliber-tribal-fintech-forum-3-peek.jpg">
-      <span class="n">11</span><span class="t">Caliber Tribal Fintech Forum</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-caliber-tribal-fintech-forum.jpg" alt="Caliber Tribal Fintech Forum" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/latusspeakeasy.html" data-clip="media/clips/latusspeakeasy.mp4">
+      <span class="media"><img src="media/t/latusspeakeasy-800.webp" srcset="media/t/latusspeakeasy-480.webp 480w, media/t/latusspeakeasy-800.webp 800w, media/t/latusspeakeasy-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Latus Speakeasy Themed Event" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Latus Speakeasy Themed Event</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="illustration"><a class="item" href="illustration3d/3d.html" data-img="images/illustration-3d.jpg?v=2">
-      <span class="n">12</span><span class="t">3D Work</span><span class="d">Illustration &amp; 3D</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/illustration-3d.jpg?v=2" alt="3D render work" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/aspen-pine.html" data-clip="media/clips/aspen-pine.mp4">
+      <span class="media"><img src="media/t/aspen-pine-800.webp" srcset="media/t/aspen-pine-480.webp 480w, media/t/aspen-pine-800.webp 800w, media/t/aspen-pine-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Aspen and Pine" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Aspen &amp; Pine</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/aspen-pine.html" data-img="images/work/brandingmerch/aspen-pine/airbnb-01.jpg">
-      <span class="n">13</span><span class="t">Aspen &amp; Pine</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-aspen-pine.jpg?v=2" alt="Aspen and Pine" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/ffkr-50th-anniversary.html">
+      <span class="media"><img src="media/t/ffkr-50th-anniversary-800.webp" srcset="media/t/ffkr-50th-anniversary-480.webp 480w, media/t/ffkr-50th-anniversary-800.webp 800w, media/t/ffkr-50th-anniversary-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="FFKR Architects 50th Anniversary environment" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">FFKR Architects 50th Anniversary</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/stem-best-practices.html" data-img="images/event-stem-best-practices.jpg">
-      <span class="n">14</span><span class="t">STEM Best Practices 2026</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-stem-best-practices.jpg" alt="STEM Best Practices 2026" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/becx.html">
+      <span class="media"><img src="media/t/becx-800.webp" srcset="media/t/becx-480.webp 480w, media/t/becx-800.webp 800w, media/t/becx-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Best Ever Conference X" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Best Ever Conference X</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/purple-cat.html" data-img="images/work/brandingmerch/purple-cat/Photos-62-peek.jpg">
-      <span class="n">15</span><span class="t">Purple Cat</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-purple-cat.jpg?v=2" alt="Purple Cat feline health and wellness" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/fintechxchange2026.html">
+      <span class="media"><img src="media/t/fintechxchange2026-800.webp" srcset="media/t/fintechxchange2026-480.webp 480w, media/t/fintechxchange2026-800.webp 800w, media/t/fintechxchange2026-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Fintech XChange 2026" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Fintech XChange 2026</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/wu150.html" data-img="images/event-wu150.jpg?v=2">
-      <span class="n">16</span><span class="t">Westminster University 150</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-wu150.jpg?v=2" alt="Westminster University 150" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/lhmholidayparty2025.html">
+      <span class="media"><img src="media/t/lhmholidayparty2025-800.webp" srcset="media/t/lhmholidayparty2025-480.webp 480w, media/t/lhmholidayparty2025-800.webp 800w, media/t/lhmholidayparty2025-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="LHM Holiday Party 2025" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Larry H. Miller Company Holiday Party 2025</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="illustration"><a class="item" href="illustration3d/women-composer-series.html" data-img="images/illustration-women-composer-series.jpg?v=2">
-      <span class="n">17</span><span class="t">Women Composer Series</span><span class="d">Illustration &amp; 3D</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/illustration-women-composer-series.jpg?v=2" alt="Women Composer Series" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/run-ventures-deer-valley.html">
+      <span class="media"><img src="media/t/run-ventures-deer-valley-800.webp" srcset="media/t/run-ventures-deer-valley-480.webp 480w, media/t/run-ventures-deer-valley-800.webp 800w, media/t/run-ventures-deer-valley-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Run Ventures at St. Regis Deer Valley" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Run Ventures at St. Regis Deer Valley</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/we-are-live-camp-set.html" data-img="images/event-we-are-live-camp-set.jpg">
-      <span class="n">18</span><span class="t">We Are Live: Camp Set</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-we-are-live-camp-set.jpg" alt="We Are Live camp set" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/caliber-tribal-fintech-forum.html">
+      <span class="media"><img src="media/t/caliber-tribal-fintech-forum-800.webp" srcset="media/t/caliber-tribal-fintech-forum-480.webp 480w, media/t/caliber-tribal-fintech-forum-800.webp 800w, media/t/caliber-tribal-fintech-forum-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Caliber Tribal Fintech Forum" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Caliber Tribal Fintech Forum</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/piattrustico.html" data-img="images/branding-piatto-rustico.jpg">
-      <span class="n">19</span><span class="t">Piatto Rustico</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-piatto-rustico.jpg" alt="Piatto Rustico" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/stem-best-practices.html">
+      <span class="media"><img src="media/t/stem-best-practices-800.webp" srcset="media/t/stem-best-practices-480.webp 480w, media/t/stem-best-practices-800.webp 800w, media/t/stem-best-practices-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="STEM Best Practices 2026" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">STEM Best Practices 2026</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/vsl-salt-summit.html" data-img="images/event-vsl-salt-summit.jpg">
-      <span class="n">20</span><span class="t">Salt Summit</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-vsl-salt-summit.jpg" alt="Salt Summit" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/purple-cat.html">
+      <span class="media"><img src="media/t/purple-cat-800.webp" srcset="media/t/purple-cat-480.webp 480w, media/t/purple-cat-800.webp 800w, media/t/purple-cat-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Purple Cat feline health and wellness" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Purple Cat</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/bgc-great-futures-gala.html" data-img="images/event-bgc-great-futures-gala.jpg">
-      <span class="n">21</span><span class="t">Boys &amp; Girls Club: Great Futures Gala</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-bgc-great-futures-gala.jpg" alt="Boys and Girls Club Great Futures Gala" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/we-are-live-camp-set.html">
+      <span class="media"><img src="media/t/we-are-live-camp-set-800.webp" srcset="media/t/we-are-live-camp-set-480.webp 480w, media/t/we-are-live-camp-set-800.webp 800w, media/t/we-are-live-camp-set-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="We Are Live camp set" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">We Are Live: Camp Set</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/macu-fest-2025.html" data-img="images/event-macu-fest.jpg?v=2">
-      <span class="n">22</span><span class="t">MACU FEST 2025</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-macu-fest.jpg?v=2" alt="MACU FEST 2025" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/piattrustico.html">
+      <span class="media"><img src="media/t/piattrustico-800.webp" srcset="media/t/piattrustico-480.webp 480w, media/t/piattrustico-800.webp 800w, media/t/piattrustico-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Piatto Rustico" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Piatto Rustico</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/uvu-presidents-scholarship-ball-2025.html" data-img="images/event-uvu-ball.jpg?v=2">
-      <span class="n">23</span><span class="t">UVU President's Scholarship Ball 2025</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-uvu-ball.jpg?v=2" alt="UVU President&#x27;s Scholarship Ball 2025" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/bgc-great-futures-gala.html">
+      <span class="media"><img src="media/t/bgc-great-futures-gala-800.webp" srcset="media/t/bgc-great-futures-gala-480.webp 480w, media/t/bgc-great-futures-gala-800.webp 800w, media/t/bgc-great-futures-gala-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Boys and Girls Club Great Futures Gala" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Boys &amp; Girls Club: Great Futures Gala</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/avalanche-6jexg.html" data-img="images/event-avalanche-carnival.jpg">
-      <span class="n">24</span><span class="t">Avalanche Software Carnival</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-avalanche-carnival.jpg" alt="Avalanche Software Carnival" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/macu-fest-2025.html">
+      <span class="media"><img src="media/t/macu-fest-2025-800.webp" srcset="media/t/macu-fest-2025-480.webp 480w, media/t/macu-fest-2025-800.webp 800w, media/t/macu-fest-2025-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="MACU FEST 2025" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">MACU FEST 2025</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/nacesaintsandsinners.html" data-img="images/event-nace-prize-wheel.jpg">
-      <span class="n">25</span><span class="t">NACE Saints and Sinners</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-nace-prize-wheel.jpg" alt="Seven deadly sins prize wheel for NACE Saints and Sinners" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/uvu-presidents-scholarship-ball-2025.html">
+      <span class="media"><img src="media/t/uvu-presidents-scholarship-ball-2025-800.webp" srcset="media/t/uvu-presidents-scholarship-ball-2025-480.webp 480w, media/t/uvu-presidents-scholarship-ball-2025-800.webp 800w, media/t/uvu-presidents-scholarship-ball-2025-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="UVU President&#x27;s Scholarship Ball 2025" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">UVU President's Scholarship Ball 2025</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/latusspeakeasy.html" data-img="images/event-latus-speakeasy.jpg">
-      <span class="n">26</span><span class="t">Latus Speakeasy Themed Event</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-latus-speakeasy.jpg" alt="Latus Speakeasy Themed Event" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/avalanche-6jexg.html">
+      <span class="media"><img src="media/t/avalanche-6jexg-800.webp" srcset="media/t/avalanche-6jexg-480.webp 480w, media/t/avalanche-6jexg-800.webp 800w, media/t/avalanche-6jexg-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Avalanche Software Carnival" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Avalanche Software Carnival</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/uprb.html" data-img="images/branding-uprb.jpg">
-      <span class="n">27</span><span class="t">Unity Pointe Regional Bank</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-uprb.jpg" alt="Unity Pointe Regional Bank" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/uprb.html">
+      <span class="media"><img src="media/t/uprb-800.webp" srcset="media/t/uprb-480.webp 480w, media/t/uprb-800.webp 800w, media/t/uprb-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Unity Pointe Regional Bank" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Unity Pointe Regional Bank</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/fcmc.html" data-img="images/branding-fcmc.jpg">
-      <span class="n">28</span><span class="t">Franklin County Medical Center</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-fcmc.jpg" alt="Franklin County Medical Center" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/fcmc.html">
+      <span class="media"><img src="media/t/fcmc-800.webp" srcset="media/t/fcmc-480.webp 480w, media/t/fcmc-800.webp 800w, media/t/fcmc-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Franklin County Medical Center" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Franklin County Medical Center</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/delights.html" data-img="images/branding-delights.jpg">
-      <span class="n">29</span><span class="t">Delights Dog Treats</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-delights.jpg" alt="Delights Dog Treats" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/delights.html">
+      <span class="media"><img src="media/t/delights-800.webp" srcset="media/t/delights-480.webp 480w, media/t/delights-800.webp 800w, media/t/delights-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Delights Dog Treats" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Delights Dog Treats</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/beanstalk.html" data-img="images/branding-beanstalk.jpg">
-      <span class="n">30</span><span class="t">Beanstalk Roasters</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-beanstalk.jpg" alt="Beanstalk Roasters" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/beanstalk.html">
+      <span class="media"><img src="media/t/beanstalk-800.webp" srcset="media/t/beanstalk-480.webp 480w, media/t/beanstalk-800.webp 800w, media/t/beanstalk-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Beanstalk Roasters" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Beanstalk Roasters</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/mainstage-vocal-arts.html" data-img="images/branding-mainstage.jpg">
-      <span class="n">31</span><span class="t">MainStage Vocal Arts</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-mainstage.jpg" alt="MainStage Vocal Arts Studio" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/mainstage-vocal-arts.html">
+      <span class="media"><img src="media/t/mainstage-vocal-arts-800.webp" srcset="media/t/mainstage-vocal-arts-480.webp 480w, media/t/mainstage-vocal-arts-800.webp 800w, media/t/mainstage-vocal-arts-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="MainStage Vocal Arts Studio" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">MainStage Vocal Arts</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/bigheartexplorers.html" data-img="images/branding-bigheart.jpg">
-      <span class="n">32</span><span class="t">Big Heart Explorers</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-bigheart.jpg" alt="Big Heart Explorers" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/bigheartexplorers.html">
+      <span class="media"><img src="media/t/bigheartexplorers-800.webp" srcset="media/t/bigheartexplorers-480.webp 480w, media/t/bigheartexplorers-800.webp 800w, media/t/bigheartexplorers-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Big Heart Explorers" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Big Heart Explorers</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/edco.html" data-img="images/branding-edco.jpg">
-      <span class="n">33</span><span class="t">Eversole Design Co.</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-edco.jpg" alt="Eversole Design Co." loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/edco.html">
+      <span class="media"><img src="media/t/edco-800.webp" srcset="media/t/edco-480.webp 480w, media/t/edco-800.webp 800w, media/t/edco-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Eversole Design Co." width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Eversole Design Co.</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="branding"><a class="item" href="brandingmerch/socialmediapa.html" data-img="images/branding-socialmedia.jpg">
-      <span class="n">34</span><span class="t">Assorted Branding and Social Media</span><span class="d">Branding &amp; Merch</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/branding-socialmedia.jpg" alt="Assorted branding and social media" loading="lazy" width="1500" height="1125">
+    <li data-cat="branding"><a class="tile" href="brandingmerch/socialmediapa.html">
+      <span class="media"><img src="media/t/socialmediapa-800.webp" srcset="media/t/socialmediapa-480.webp 480w, media/t/socialmediapa-800.webp 800w, media/t/socialmediapa-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Assorted branding and social media" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Assorted Branding and Social Media</span><span class="d">Branding &amp; Merch</span></span>
     </a></li>
-    <li data-cat="illustration"><a class="item" href="illustration3d/sketches.html" data-img="images/illustration-sketches.jpg?v=2">
-      <span class="n">35</span><span class="t">Sketches &amp; Illustration</span><span class="d">Illustration &amp; 3D</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/illustration-sketches.jpg?v=2" alt="Sketches and illustration" loading="lazy" width="1500" height="1125">
+    <li data-cat="illustration"><a class="tile" href="illustration3d/sketches.html">
+      <span class="media"><img src="media/t/sketches-800.webp" srcset="media/t/sketches-480.webp 480w, media/t/sketches-800.webp 800w, media/t/sketches-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Sketches and illustration" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Sketches &amp; Illustration</span><span class="d">Illustration &amp; 3D</span></span>
     </a></li>
-    <li data-cat="illustration"><a class="item" href="illustration3d/bookmarks-postcards.html" data-img="images/illustration-bookmarks.jpg?v=2">
-      <span class="n">36</span><span class="t">Bookmarks &amp; Postcards</span><span class="d">Illustration &amp; 3D</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/illustration-bookmarks.jpg?v=2" alt="Bookmarks and postcards" loading="lazy" width="1500" height="1125">
+    <li data-cat="illustration"><a class="tile" href="illustration3d/bookmarks-postcards.html">
+      <span class="media"><img src="media/t/bookmarks-postcards-800.webp" srcset="media/t/bookmarks-postcards-480.webp 480w, media/t/bookmarks-postcards-800.webp 800w, media/t/bookmarks-postcards-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Bookmarks and postcards" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Bookmarks &amp; Postcards</span><span class="d">Illustration &amp; 3D</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/adobe-winter-market.html" data-img="images/event-adobe-winter-market.jpg">
-      <span class="n">37</span><span class="t">Adobe Winter Festival Market</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-adobe-winter-market.jpg" alt="Adobe Winter Festival Market" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/adobe-winter-market.html">
+      <span class="media"><img src="media/t/adobe-winter-market-800.webp" srcset="media/t/adobe-winter-market-480.webp 480w, media/t/adobe-winter-market-800.webp 800w, media/t/adobe-winter-market-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Adobe Winter Festival Market" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Adobe Winter Festival Market</span><span class="d">Event Design</span></span>
     </a></li>
-    <li data-cat="event"><a class="item" href="event-design/nearmap-gala-2022.html" data-img="images/event-nearmap-gala-2022.jpg">
-      <span class="n">38</span><span class="t">Nearmap Gala 2022</span><span class="d">Event Design</span><span class="go" aria-hidden="true">&rarr;</span>
-      <img class="thumb" src="images/event-nearmap-gala-2022.jpg" alt="Nearmap Gala 2022" loading="lazy" width="1500" height="1125">
+    <li data-cat="event"><a class="tile" href="event-design/nearmap-gala-2022.html">
+      <span class="media"><img src="media/t/nearmap-gala-2022-800.webp" srcset="media/t/nearmap-gala-2022-480.webp 480w, media/t/nearmap-gala-2022-800.webp 800w, media/t/nearmap-gala-2022-1200.webp 1200w" sizes="(min-width: 1000px) 30vw, 50vw" alt="Nearmap Gala 2022" width="1500" height="1125" loading="lazy" decoding="async"></span>
+      <span class="meta"><span class="t">Nearmap Gala 2022</span><span class="d">Event Design</span></span>
     </a></li>
-  </ul>
-</main>
-
-<div class="peek" id="peek" aria-hidden="true"><img id="peekImg" src="" alt=""></div>
+    </ul>
+  </main>
+</div>
 
 <section class="quote">
   <blockquote>&ldquo;Working with Anthony was an absolute pleasure. He truly captured my vision and exceeded expectations.&rdquo;</blockquote>
@@ -223,7 +220,7 @@
   <span class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
 </footer>
 
-<script src="site.js"></script>
+<script src="home.js" defer></script>
 <script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>
