@@ -5,6 +5,14 @@
 <title>About : Eversole Design Co.</title>
 <meta name="description" content="Anthony Eversole is a Salt Lake City based designer specializing in brand identity, custom lettering, illustration, event design, and packaging.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/images/brand/mark-ink.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eversole Design Co.">
+<meta property="og:title" content="About : Eversole Design Co.">
+<meta property="og:description" content="Anthony Eversole is a Salt Lake City based designer specializing in brand identity, custom lettering, illustration, event design, and packaging.">
+<meta property="og:url" content="https://eversole.design/about">
+<meta property="og:image" content="https://eversole.design/images/event-ucua-summit.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="site.css">
 <script>document.documentElement.className+=" js"</script>
 </head>
@@ -36,7 +44,7 @@
       <span class="eyebrow">Salt Lake City</span>
       <h1>My work spans print, digital, and live event design.</h1>
       <p>Art and design have been a part of my life for as long as I can remember. What started as a childhood obsession with doodling on every available surface (sorry, mom) turned into a lifelong creative pursuit. After years of juggling design as a side hustle while working in music and theatre, I finally gave in to the inevitable and made it my primary focus. My eight year old self would be smugly nodding right now, he always knew this was the plan.</p>
-      <p>My background is a lot of a creative whirlwind. I'm a trained classical vocalist, opera and musical theatre director, and voice teacher, which means I've spent years telling stories, managing productions, and making sure nobody missed their cue. Those same skills, attention to detail, composition, and bringing big ideas to life, now fuel my work as a graphic artist, whether I'm crafting a brand identity, custom lettering, or a mix of artistic precision and creative enthusiasm (with significantly fewer high notes involved).</p>
+      <p>My background is a bit of a creative whirlwind. I'm a trained classical vocalist, opera and musical theatre director, and voice teacher, which means I've spent years telling stories, managing productions, and making sure nobody missed their cue. Those same skills (attention to detail, composition, and bringing big ideas to life) now fuel my work as a graphic artist. Every brand identity and piece of custom lettering gets the same mix of artistic precision and creative enthusiasm, with significantly fewer high notes involved.</p>
       <p>I specialize in visual brand identity, custom lettering, illustration, packaging design, merch, and clothing design. Whether you're launching a brand, revamping your aesthetic, or just need something that looks as awesome as your idea is, I'd love to help.</p>
       <p>In addition to my freelance work, I also work as part of a small design team at In The Event, an event design company in Salt Lake City that provides design and rental services for corporate events, conferences, weddings, and more.</p>
       <p class="close">Let's make something great together.</p>
@@ -159,10 +167,11 @@
 </div>
 
 <footer class="foot">
-  <span>&#169; Eversole Design Co.</span>
+  <span>&#169; <span data-year>2026</span> Eversole Design Co.</span>
   <span class="links"><a href="mailto:eversole.anthony@gmail.com">eversole.anthony@gmail.com</a><a href="https://linkedin.com/in/anthonyeversole/">LinkedIn</a><a href="https://instagram.com/eversole_design">Instagram</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
 </footer>
 
 <script src="page.js"></script>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>
