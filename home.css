@@ -11,8 +11,8 @@ html{ color-scheme:dark; }
 .nav{ border-bottom-color:var(--line); }
 .hero-stage, .foot, .quote, .contact, .pn{ border-color:var(--line); }
 
-.stage{ display:grid; grid-template-columns:minmax(19rem,32%) minmax(0,1fr); align-items:start; border-top:1px solid var(--line); }
-.rail{ position:sticky; top:4rem; height:calc(100vh - 4rem); height:calc(100dvh - 4rem); padding:clamp(1.4rem,2.6vw,2.4rem) var(--pad); display:flex; flex-direction:column; gap:1.4rem; border-right:1px solid var(--line); }
+.stage{ display:grid; grid-template-columns:minmax(19rem,32%) minmax(0,1fr); align-items:start; }
+.rail{ background:var(--ground); position:sticky; top:4rem; height:calc(100vh - 4rem); height:calc(100dvh - 4rem); padding:clamp(1.4rem,2.6vw,2.4rem) var(--pad); display:flex; flex-direction:column; gap:1.4rem; border-right:1px solid var(--line); }
 .name-video{ display:block; width:100%; height:auto; aspect-ratio:1280/550; mix-blend-mode:lighten; margin-left:-3%; width:106%; max-width:none; }
 .lede{ margin:0; font:400 1.05rem/1.5 var(--body); max-width:30ch; color:var(--ink); }
 .filters{ display:flex; flex-direction:column; align-items:flex-start; gap:.1rem; font:500 .75rem/1 var(--mono); letter-spacing:.08em; text-transform:uppercase; margin-top:auto; }
