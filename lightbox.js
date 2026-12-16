@@ -59,7 +59,8 @@
 
   box.addEventListener('close', function () {
     document.documentElement.classList.remove('lb-open');
-    big.removeAttribute('src');
+    // The close event fires after a tick; skip cleanup if it was reopened meanwhile.
+    if (!box.open) big.removeAttribute('src');
     if (opener) opener.focus();
   });
 
