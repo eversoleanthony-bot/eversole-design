@@ -1,0 +1,3 @@
+/illustration3d /illustration 301
+/illustration3d.html /illustration 301
+/illustration3d/* /illustration/:splat 301
