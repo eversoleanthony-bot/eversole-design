@@ -15,7 +15,19 @@
     filterBtns.forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === cat));
     });
+    markLead();
   }
+  /* The first visible tile gets .lead so a layout can feature it. */
+  function markLead() {
+    if (!tiles) return;
+    var first = true;
+    tiles.querySelectorAll('li').forEach(function (li) {
+      var lead = first && !li.hidden;
+      li.classList.toggle('lead', lead);
+      if (lead) first = false;
+    });
+  }
+  markLead();
   filterBtns.forEach(function (b) {
     b.addEventListener('click', function () { setFilter(b.getAttribute('data-filter')); });
   });
@@ -62,6 +74,11 @@
   var nameVideo = document.getElementById('nameVideo');
   if (nameVideo) {
     if (calm) { nameVideo.removeAttribute('autoplay'); nameVideo.pause(); }
-    else { var q = nameVideo.play(); if (q && q.catch) q.catch(function () {}); }
+    else {
+      var q = nameVideo.play(); if (q && q.catch) q.catch(function () {});
+      nameVideo.addEventListener('pointerenter', function () {
+        if (nameVideo.ended) { nameVideo.currentTime = 0; nameVideo.play(); }
+      });
+    }
   }
 })();
