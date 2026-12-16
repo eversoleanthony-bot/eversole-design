@@ -7,8 +7,8 @@
 .btn:hover, .cta-btn:hover{ background:var(--ink); color:var(--ground); }
 
 /* Masthead */
-.mast{ padding:clamp(1.6rem,3.6vw,3.2rem) var(--pad) 1.4rem; }
-.name{ margin:0; font:800 clamp(2.9rem,11.4vw,12rem)/.84 var(--display); letter-spacing:-.06em; display:flex; flex-wrap:wrap; align-items:flex-end; gap:0 .22em; padding-bottom:.08em; }
+.mast{ padding:clamp(1.4rem,3vw,2.4rem) var(--pad) 1.2rem; }
+.name{ margin:0; font:800 clamp(2.9rem,9.6vw,9.8rem)/.84 var(--display); letter-spacing:-.06em; display:flex; flex-wrap:wrap; align-items:flex-end; gap:0 .22em; padding-bottom:.08em; }
 .name .w{ display:inline-block; overflow:hidden; padding-bottom:.12em; margin-bottom:-.12em; }
 .name .w > span{ display:inline-block; }
 .name .dot{ display:inline-block; width:.17em; height:.17em; background:var(--accent); margin-left:-.12em; margin-bottom:.04em; }
@@ -37,10 +37,10 @@
 @media (min-width:1000px){
   .tiles li.lead{ grid-column:span 2; grid-row:span 2; }
   .tiles li.lead .tile{ display:flex; flex-direction:column; height:100%; }
-  .tiles li.lead .media{ aspect-ratio:auto; flex:1; min-height:20rem; }
+  .tiles li.lead .media{ aspect-ratio:auto; flex:1; min-height:18rem; }
 }
 .tile{ display:block; text-decoration:none; color:inherit; }
-.media{ display:block; position:relative; overflow:hidden; aspect-ratio:4/3; background:#e4e1da; }
+.media{ display:block; position:relative; overflow:hidden; aspect-ratio:16/10; background:#e4e1da; }
 .media img, .media video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 .media video{ opacity:0; transition:opacity .25s; }
 .tile.is-playing .media video{ opacity:1; }
