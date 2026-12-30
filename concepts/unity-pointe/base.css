@@ -1,0 +1,5 @@
+@font-face{font-family:H;src:url(fonts/h.woff2);font-weight:700}@font-face{font-family:F;src:url(fonts/figtree-latin-400-normal.woff2)}@font-face{font-family:F;src:url(fonts/figtree-latin-600-normal.woff2);font-weight:600}@font-face{font-family:F;src:url(fonts/figtree-latin-700-normal.woff2);font-weight:700}
+:root{--blue:#1E3E59;--pearl:#0F1E2B;--orange:#D98841;--fawn:#8F592E;--tint:#F3E3D4}
+*{box-sizing:border-box;margin:0;padding:0}img{max-width:100%;display:block}a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.flag{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;background:#fff;color:#222;font:13px/1.5 F,sans-serif;padding:8px 16px;border-bottom:1px solid #ddd}
